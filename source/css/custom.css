@@ -22,3 +22,26 @@ button:hover,
 .banner-container {
   cursor: url('/images/cursor.png'), auto !important;
 }
+
+/* 头图区域所有元素统一用自定义默认光标，悬停可点击元素用小手图 */
+#banner,
+.banner,
+.banner-container,
+#banner *,
+.banner * {
+  cursor: url('/images/cursor.png'), auto !important;
+}
+
+#banner a,
+#banner button,
+#banner .btn,
+#banner [role="button"],
+#banner .banner-arrow,
+.banner a,
+.banner button,
+.banner .scroll-down,
+.banner .banner-arrow,
+.banner .mouse,
+.banner .banner-mask {
+  cursor: url('/images/pointer.png'), pointer !important;
+}
