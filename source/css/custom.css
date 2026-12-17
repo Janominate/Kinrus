@@ -1,0 +1,24 @@
+html, body {
+  cursor: url('/images/cursor.png'), auto;
+}
+
+a,
+a:link,
+a:visited,
+a:hover,
+a:active,
+button,
+button:hover,
+.btn,
+.btn:hover,
+.footer a,
+.navbar a,
+#banner a {
+  cursor: url('/images/pointer.png'), pointer !important;
+}
+
+#banner,
+.banner,
+.banner-container {
+  cursor: url('/images/cursor.png'), auto !important;
+}
